@@ -1,0 +1,8 @@
+{
+  "name": "Remix Crown Clash 1v1",
+  "description": "Prototipo jugable 1v1 en tiempo real estilo Tower Clash en HTML5 Canvas optimizado para pantalla táctil vertical 9:16.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
